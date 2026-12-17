@@ -1,0 +1,27 @@
+{
+  "name": "タイリョクテスト｜新体力テストの集計",
+  "short_name": "タイリョクテスト",
+  "description": "新体力テスト（12〜19歳）の記録から項目別得点・合計点・総合評価を自動計算。クラスのまとめ、レーダーチャートつき個人カード、前年との比較も。",
+  "id": "/tairyoku-test/",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f4f6f8",
+  "theme_color": "#16a34a",
+  "lang": "ja",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
